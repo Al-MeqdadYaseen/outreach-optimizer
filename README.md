@@ -54,7 +54,3 @@ An AI-powered B2B sales tool that generates highly customized cold outreach emai
 2. Paste your standard sales pitch or value proposition into the **Your Generic Pitch** field.
 3. Click **Initialize Generation** and watch the AI craft a tailored email.
 4. Copy the generated output and send!
-
-## License
-
-MIT
